@@ -1,0 +1,11 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.ucb.tdd</groupId>
+    <artifactId>smartcampus-tdd</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+  </parent>
+  <artifactId>SEVERICH_ARAMAYO_AXL_KEVIN</artifactId>
+  <name>SEVERICH_ARAMAYO_AXL_KEVIN</name>
+  <packaging>jar</packaging>
+</project>
